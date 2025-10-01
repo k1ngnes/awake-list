@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: IrishGrover;
+  src: url("../src/assets/fonts/IrishGrover-Regular.ttf");
+}
+  
+@theme {
+  --color-dark-peach: #D08566;
+  --color-orange-peach: #D77335;
+  --color-pale-orange-peach: #D77335;
+  --color-search-peach: #ead1bd;
+  --color-search-darker-peach: #b5967f;
+  --color-search-text: #392c22;
+  --color-search-brown: #937158;
+  --font-grover: IrishGrover, sans-serif;
+}
+
+body {
+  background-color: #EDE3D9;
+}
